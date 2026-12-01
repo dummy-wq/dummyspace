@@ -1,5 +1,6 @@
 import RecentPosts from "../components/RecentPosts";
 import Paintings from "../components/Paintings";
+import Dispatches from "../components/Dispatches";
 
 export const metadata = {
   title: 'dummyspace',
@@ -17,6 +18,7 @@ export default function Home() {
         <div className="flex-1">
           <RecentPosts />
           <Paintings />
+          <Dispatches />
         </div>
         <aside className="self-start md:sticky md:top-5 w-full md:w-60 flex flex-col gap-5">
           <a

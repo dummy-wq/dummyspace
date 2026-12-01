@@ -2,12 +2,12 @@ import Image from 'next/image';
 
 export default function Paintings() {
   return (
-    <div>
-      <h2 className="bg-cyan-800 text-amber-100 text-xl p-4 font-extrabold mb-4 mt-20">
+    <details>
+      <summary className="bg-cyan-800 text-amber-100 text-xl p-4 font-extrabold mt-5 cursor-pointer list-none hover:underline">
         Things I&apos;ve painted (click/tap on titles)
-      </h2>
+      </summary>
 
-      <div className="grid grid-cols-2 gap-7">
+      <div className="grid grid-cols-2 gap-7 mt-5 items-start">
 
         <article className="bg-amber-200 hover:bg-amber-400 transition-colors p-4">
           <div className="relative h-72 w-full">
@@ -55,7 +55,7 @@ export default function Paintings() {
           </div>
           <details className="mt-3 text-center text-fuchsia-900">
             <summary className="text-xl cursor-pointer hover:underline list-none">weird matchsticks</summary>
-            <p className="mt-5 text-xs">This one's an outlier. I knew what green I wanted to use. I wanted to involve matchsticks. And the rest just happened. I remember that at the time, I was struggling to light my cigarettes using matchsticks. My hands were so shaky in all that profuse exhaustion and stress. The face? I don't know how that even happened. One second I was painting a squiggly black line and then boom! Face. I think this was when I realised how easily I can set fire to things(myself included). </p>
+            <p className="mt-5 text-xs">This one's an outlier. I knew what green I wanted to use. I wanted to involve matchsticks. And the rest just happened. I remember that at the time, I was struggling to light my cigarettes using matchsticks. The face? I don't know how that even happened. One second I was painting a squiggly black line and then boom! Face. Looking at matchsticks. </p>
           </details>
         </article>
 
@@ -101,6 +101,6 @@ export default function Paintings() {
           </details>
         </article>
       </div>
-    </div>
+    </details>
   );
 }
