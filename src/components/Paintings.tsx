@@ -96,7 +96,7 @@ export default function Paintings() {
           <details className="mt-3 text-center text-fuchsia-900">
             <summary className="text-xl cursor-pointer hover:underline list-none">filth</summary>
             <p className="mt-5 text-xs">Dirty. Dirty. Dirty. Mud. Cum. Blood. Shit. Dirty. Nasty. Hatred. Anger. Disappointment. Betrayal. Frustration. Dismay. Contempt. Agony. Disgust. 
-              Yeah this one was really fun too I won't lie. It doesn't really have any form at all. There's no structure here. It's a damn mosaic of textures and colours. I messed around with letting these colours bleed into one another. Yeah it really felt like a culmination of some of the dark and filthy stuff I'd been unable to express. It came after I started writing my little public diary entries on my Substack. Weirdly enough, writing seemed to open up that side of things for me. And then... this happened. 
+              Yeah this one was really fun too I won't lie. It doesn't really have any form at all. There's no structure here. It's a damn mosaic of textures and colours. I messed around with letting these colours bleed into one another. Yeah it really felt like a culmination of some of the dark and filthy stuff I'd been unable to express. It came after I started writing my little public diary entries on my Substack. Weirdly enough, writing seemed to open up that side of things for me.
             </p>
           </details>
         </article>
