@@ -4,7 +4,7 @@ export default function Paintings() {
   return (
     <details>
       <summary className="bg-cyan-800 text-amber-100 text-xl p-4 font-extrabold mt-5 cursor-pointer list-none hover:underline">
-        Things I&apos;ve painted (click/tap on titles)
+        Things I&apos;ve painted
       </summary>
 
       <div className="grid grid-cols-2 gap-7 mt-5 items-start">

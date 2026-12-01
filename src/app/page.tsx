@@ -12,7 +12,8 @@ export default function Home() {
     <main className="w-full p-2 pl-4">
       <h1 className="text-4xl md:text-7xl font-extrabold inline-block scale-x-125 origin-left text-blue-700">dummyspace</h1>
       <p className="mt-2 mb-15">
-        Here&apos;s a bunch of cool things! My paintings, writing, maybe music and my code!
+        Here&apos;s a bunch of cool things! My paintings, writing, maybe music and my code! 
+        Click everywhere!
       </p>
       <div className="flex flex-col md:flex-row gap-28">
         <div className="flex-1">

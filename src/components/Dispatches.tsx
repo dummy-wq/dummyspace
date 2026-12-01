@@ -8,6 +8,7 @@ export default function Dispatches() {
     const allPieces = fs
         .readdirSync(folder)
         .filter((file) => file.endsWith('.md'))
+        .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
         .map((file) => fs.readFileSync(path.join(folder, file), 'utf-8'));
 
 
