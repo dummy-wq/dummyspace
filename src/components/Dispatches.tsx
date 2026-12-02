@@ -20,7 +20,7 @@ export default function Dispatches() {
 
             <div className="grid grid-cols-4 gap-7 mt-5 items-start">
                 {allPieces.map((text, i) => (
-                <article key={i} className="bg-amber-200 hover:bg-amber-400 transition-colors p-4 col-span-2">
+                <article key={i} className="bg-amber-200 hover:bg-amber-400 transition-colors p-4 md:col-span-2 col-span-4">
                     <details className="text-fuchsia-900">
                                 <summary className="text-xl cursor-pointer hover:underline list-none text-center">
                                     Dispatch {i + 1}
