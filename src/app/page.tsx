@@ -9,8 +9,8 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <main className="w-full p-2 pl-4">
-      <h1 className="text-4xl md:text-7xl font-extrabold inline-block scale-x-125 origin-left text-blue-700">dummyspace</h1>
+    <main className="w-full p-4 pl-4">
+      <h1 className="text-6xl md:text-7xl font-extrabold inline-block scale-x-125 origin-left text-blue-700">dummyspace</h1>
       <p className="mt-2 mb-15">
         Here&apos;s a bunch of cool things! My paintings, writing, maybe music and my code! 
         Click everywhere!
