@@ -16,7 +16,7 @@ export default async function RecentPosts() {
             key={post.guid}
             href={post.link}
             target="_blank"
-            className="p-4 bg-amber-200 hover:bg-amber-400 transition-colors"
+            className="p-1 bg-amber-200 hover:bg-amber-400 transition-colors"
           >
             <h3 className="text-xl text-purple-800 text-center hover:underline">{post.title}</h3>
             <p className="text-xs text-right">
