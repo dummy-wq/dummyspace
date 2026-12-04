@@ -14,7 +14,7 @@ export default function Dispatches() {
 
     return (
         <details>
-            <summary className="bg-green-700 text-amber-100 text-xl p-2 font-extrabold mt-5 cursor-pointer list-none hover:underline">
+            <summary className="bg-green-700 text-amber-100 text-xl p-4 font-extrabold mt-5 cursor-pointer list-none hover:underline">
             Dispatches
             </summary>
 
