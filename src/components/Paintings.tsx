@@ -7,7 +7,7 @@ export default function Paintings() {
         Things I&apos;ve painted
       </summary>
 
-      <div className="grid grid-cols-2 gap-7 mt-5 items-start">
+      <div className="grid grid-cols-2 gap-5 mt-5 items-start">
 
         <article className="bg-amber-200 hover:bg-amber-400 transition-colors p-4">
           <div className="relative h-72 w-full">

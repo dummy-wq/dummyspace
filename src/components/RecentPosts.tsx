@@ -7,10 +7,10 @@ export default async function RecentPosts() {
 
   return (
     <details>
-      <summary className="text-xl p-4 text-amber-100 font-extrabold bg-red-700 cursor-pointer list-none hover:underline">
+      <summary className="text-xl p-4 text-amber-100 font-extrabold bg-red-800 cursor-pointer list-none hover:underline">
         Things I&apos;ve written
       </summary>
-      <div className="grid gap-7 mt-5">
+      <div className="grid gap-5 mt-5">
         {recentPosts.map((post) => (
           <a
             key={post.guid}
