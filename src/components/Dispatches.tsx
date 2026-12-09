@@ -22,10 +22,10 @@ export default function Dispatches() {
                 {allPieces.map((text, i) => (
                 <article key={i} className="bg-amber-200 hover:bg-amber-400 transition-colors p-2 md:col-span-2 col-span-4 ">
                     <details className="text-fuchsia-900">
-                                <summary className={`text-xl cursor-pointer hover:underline list-none text-center ${[18, 23, 26, 28, 29,30].includes(i + 1) ? 'text-red-800' : ''}`}>
+                                <summary className={`text-xl cursor-pointer hover:underline list-none text-center ${[18, 23, 26, 28, 29, 30, 31, 32].includes(i + 1) ? 'text-red-800' : ''}`}>
                                     Dispatch {i + 1}
                                 </summary>
-                                <p className={`mt-3 whitespace-pre-wrap text-sm ${[18, 23, 26, 28, 29,30].includes(i + 1) ? 'text-red-800' : ''}`}>
+                                <p className={`mt-3 whitespace-pre-wrap text-sm ${[18, 23, 26, 28, 29, 30, 31, 32].includes(i + 1) ? 'text-red-800' : ''}`}>
                                     {text}
                                 </p>
                     </details>
